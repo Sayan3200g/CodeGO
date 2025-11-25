@@ -1,0 +1,5 @@
+{
+  "name": "codeGO",
+  "description": "A gamified, Duolingo-style platform to learn Python, JavaScript, HTML, and CSS directly in the browser.",
+  "requestFramePermissions": []
+}
